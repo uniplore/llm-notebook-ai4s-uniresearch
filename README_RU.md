@@ -12,8 +12,7 @@
 
 **[Попробуйте на статье →](https://uniresearch.ai)** · [Открыть документацию](https://docs.uniresearch.ai)
 
-🔥 Более XX XXX исследователей выбирают нас · ⚡ поиск литературы на 45% быстрее (по сравнению с ручным поиском; источник: официальный сайт) · 🧩 15 функциональных модулей · 🌐 документация на 10 языках
-<!-- Замените XX XXX на проверенную реальную цифру перед публикацией; см. perf.md, часть десятая (четвёртая) -->
+📚 500 млн+ научных публикаций · 🧩 20 ТБ+ графа знаний · 🗂️ 1 млрд+ записей метаданных · 🔗 12 млрд семантических связей
 
 [![Website](https://img.shields.io/badge/Website-uniresearch.ai-1f549e?style=flat-square)](https://uniresearch.ai)
 [![Documentation](https://img.shields.io/badge/Docs-docs.uniresearch.ai-2e6e7d?style=flat-square)](https://docs.uniresearch.ai)

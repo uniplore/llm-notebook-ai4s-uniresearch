@@ -12,8 +12,7 @@
 
 **[논문 한 편으로 시작하기 →](https://uniresearch.ai)** · [온라인 문서 보기](https://docs.uniresearch.ai)
 
-🔥 XX,XXX+ 명의 연구자가 선택했습니다 · ⚡ 문헌 검색 효율 45% 향상(수동 검색 대비, 출처: 공식 웹사이트) · 🧩 15개 기능 모듈 · 🌐 10개 언어 문서
-<!-- 공개 전 XX,XXX+ 를 검증 가능한 실제 수치로 교체하세요. perf.md 참조 -->
+📚 5억 편 이상의 학술 문헌 · 🧩 20TB+ 지식 그래프 · 🗂️ 10억 건 이상의 메타데이터 · 🔗 120억 건의 시맨틱 관계
 
 [![Website](https://img.shields.io/badge/Website-uniresearch.ai-1f549e?style=flat-square)](https://uniresearch.ai)
 [![Documentation](https://img.shields.io/badge/Docs-docs.uniresearch.ai-2e6e7d?style=flat-square)](https://docs.uniresearch.ai)

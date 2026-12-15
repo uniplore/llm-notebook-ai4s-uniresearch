@@ -12,8 +12,7 @@ Una plataforma de investigación académica inteligente y un espacio integral de
 
 **[Pruébalo con un artículo →](https://uniresearch.ai)** · [Ver la documentación](https://docs.uniresearch.ai)
 
-🔥 +XX.XXX investigadores confían en nosotros · ⚡ búsqueda de literatura un 45% más rápida (frente a la búsqueda manual; fuente: sitio web oficial) · 🧩 15 módulos funcionales · 🌐 documentación en 10 idiomas
-<!-- Sustituye XX.XXX por una cifra real verificable antes del lanzamiento; consulta perf.md, parte décima (cuatro) -->
+📚 500M+ artículos académicos · 🧩 20 TB+ de grafo de conocimiento · 🗂️ 1.000M+ registros de metadatos · 🔗 12.000M relaciones semánticas
 
 [![Website](https://img.shields.io/badge/Website-uniresearch.ai-1f549e?style=flat-square)](https://uniresearch.ai)
 [![Documentation](https://img.shields.io/badge/Docs-docs.uniresearch.ai-2e6e7d?style=flat-square)](https://docs.uniresearch.ai)

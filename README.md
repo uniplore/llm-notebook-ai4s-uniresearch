@@ -12,8 +12,7 @@ An intelligent academic research platform and all-in-one AI for Science (AI4S) w
 
 **[Try it with a paper →](https://uniresearch.ai)** · [Read the docs](https://docs.uniresearch.ai)
 
-🔥 Trusted by XX,XXX+ researchers · ⚡ 45% faster literature retrieval (vs. manual search; source: official website) · 🧩 15 modules · 🌐 10 languages
-<!-- Replace XX,XXX+ with a verified figure before launch; see perf.md -->
+📚 500M+ academic papers · 🧩 20TB+ knowledge graph · 🗂️ 1B+ metadata records · 🔗 12B semantic relations
 
 [![Website](https://img.shields.io/badge/Website-uniresearch.ai-1f549e?style=flat-square)](https://uniresearch.ai)
 [![Documentation](https://img.shields.io/badge/Docs-docs.uniresearch.ai-2e6e7d?style=flat-square)](https://docs.uniresearch.ai)

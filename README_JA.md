@@ -12,8 +12,7 @@
 
 **[論文を 1 本試す →](https://uniresearch.ai)** · [オンラインドキュメントを見る](https://docs.uniresearch.ai)
 
-🔥 XX,XXX+ 人の研究者に利用されています · ⚡ 文献検索の効率を 45% 向上（手作業検索比、データ出典：公式サイト）· 🧩 15 の機能モジュール · 🌐 10 言語のドキュメント
-<!-- 公開前に XX,XXX+ を検証可能な実数値へ置き換えてください（perf.md 第十部分（四）を参照） -->
+📚 5億件以上の学術文献 · 🧩 20TB+ の知識グラフ · 🗂️ 10億件以上のメタデータ · 🔗 120億件のセマンティック関係
 
 [![Website](https://img.shields.io/badge/Website-uniresearch.ai-1f549e?style=flat-square)](https://uniresearch.ai)
 [![Documentation](https://img.shields.io/badge/Docs-docs.uniresearch.ai-2e6e7d?style=flat-square)](https://docs.uniresearch.ai)

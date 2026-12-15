@@ -12,8 +12,7 @@
 
 **[拿一篇论文试试 →](https://uniresearch.ai)** · [查看在线文档](https://docs.uniresearch.ai)
 
-🔥 XX,XXX+ 研究者的共同选择 · ⚡ 检索效率提升 45%（对比人工检索，数据来源：官网）· 🧩 15 个功能模块 · 🌐 10 种语言文档
-<!-- 上线前请将 XX,XXX+ 替换为可核验的真实数据，见 perf.md 第十部分（四） -->
+📚 5亿+篇全域学术文献 · 🧩 20TB+ 知识图谱体量 · 🗂️ 10亿+条元数据记录 · 🔗 120亿条语义关系
 
 [![Website](https://img.shields.io/badge/Website-uniresearch.ai-1f549e?style=flat-square)](https://uniresearch.ai)
 [![Documentation](https://img.shields.io/badge/Docs-docs.uniresearch.ai-2e6e7d?style=flat-square)](https://docs.uniresearch.ai)

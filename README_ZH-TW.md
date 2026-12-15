@@ -12,8 +12,7 @@
 
 **[拿一篇論文試試 →](https://uniresearch.ai)** · [查看線上文件](https://docs.uniresearch.ai)
 
-🔥 XX,XXX+ 研究者的共同選擇 · ⚡ 檢索效率提升 45%（對比人工檢索，資料來源：官網）· 🧩 15 個功能模組 · 🌐 10 種語言文件
-<!-- 上線前請將 XX,XXX+ 替換為可查證的真實數據，見 perf.md 第十部分（四） -->
+📚 5億+篇全域學術文獻 · 🧩 20TB+ 知識圖譜體量 · 🗂️ 10億+條中繼資料紀錄 · 🔗 120億條語義關係
 
 [![Website](https://img.shields.io/badge/Website-uniresearch.ai-1f549e?style=flat-square)](https://uniresearch.ai)
 [![Documentation](https://img.shields.io/badge/Docs-docs.uniresearch.ai-2e6e7d?style=flat-square)](https://docs.uniresearch.ai)
