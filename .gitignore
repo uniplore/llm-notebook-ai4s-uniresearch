@@ -1,0 +1,24 @@
+# 本地内部资料（不入库）
+docs/ignore/
+
+# AI 编码工具的本地配置与缓存
+.workbuddy/
+.qoder/
+.cursor/
+.claude/
+.codex/
+.copilot/
+.augment/
+.windsurf/
+.trae/
+.lingma/
+.comate/
+.codegeex/
+.aider*/
+.continue/
+.cline/
+.roo/
+.kilocode/
+.gemini/
+.openai/
+.serena/

@@ -1,0 +1,26 @@
+{
+  "description": "One-stop AI-powered research platform (AI4S): LLM-driven knowledge base & knowledge graph, literature management & AI review, research writing, AI experiments, project & task management, and team collaboration. Docs: https://docs.uniresearch.ai",
+  "homepage": "https://uniresearch.ai",
+  "topics": [
+    "llm",
+    "ai",
+    "ai4s",
+    "ai-for-science",
+    "research",
+    "science",
+    "knowledge-graph",
+    "knowledge-base",
+    "literature-management",
+    "literature-review",
+    "note-taking",
+    "scientific-writing",
+    "research-writing",
+    "research-tools",
+    "research-assistant",
+    "project-management",
+    "task-management",
+    "collaboration",
+    "ai-agent",
+    "mcp"
+  ]
+}
